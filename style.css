@@ -1,0 +1,279 @@
+html{
+    scroll-behavior: smooth;
+}
+ul{
+    list-style:none;
+}
+a{
+    text-decoration: none;
+}
+.container{
+    max-width: 1100px;
+    margin: auto;
+}
+.primary-text{
+color:rgb(46, 20, 65);
+}
+.btn-primary:hover{
+    background: darksalmon;
+}
+.btn{
+    display: inline-block;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 15px;
+}
+.btn-primary{
+    color: aliceblue;
+    border: 1px solid #fff;
+
+}
+.btn-secondary{
+    color:beige;
+    background: dimgrey;
+    margin-top: 2rem;
+}
+.btn-primary:hover,
+.btn-secondary:hover{
+    background:plum
+}
+header{
+    height: 100vh;
+    background: url('Screenshot_20250911-220009_(1).png')center center/cover no-repeat;
+}
+
+#navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: darkgrey;
+}
+
+#navbar img{
+    width: 60px;
+    height:60px;
+    margin-left: 100px;
+}
+#navbar ul {
+    display: flex;
+    margin-right: 100px;
+
+}
+#navbar ul li a {
+    padding: 15px 20px;
+    color: black;
+    font-weight: 600;
+}
+#navbar ul li a:hover{
+    border-bottom: 2px solid navy;
+}
+header .content{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 75%;
+}
+header .content h1{
+    font-size: 40px;
+}
+header .content p{
+    margin: 20px 0 40px;
+
+}
+
+
+#about .title,
+#products .title,
+#offers .title{
+    text-align: center;
+    margin-bottom: 20px;
+}
+#about h2,
+#products h2,
+#offers h2{
+    
+    font-size: 40px;
+    color:darkslateblue;
+    margin-bottom: 20px;
+}
+#about .title p,
+#offers .title p{
+    font-size:14px;
+    color:darkcyan;
+    font-weight: 600;
+}
+#abut .about-content img{
+    width: 300px;
+    height: 200px;
+}
+ #about .about-content p{
+    color:aliceblue;
+    margin-right: 7rem;
+    font-weight: 500;
+    line-height: 1.6;
+ }  
+ #products {
+    width: 200vh;
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    background: url("oiuyjkl;2025-09-12 174302.png")center center/cover fixed;
+ } 
+ #products h2{
+    color: lightpink;
+ }
+ #products.title p{
+    color: bisque;
+    font-weight: 500;
+ }
+ #products .products-items {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+ }
+ #products.products-items img{
+    width: 200px;
+ }
+ #products .products-items p{
+    font-size: 14px;
+    padding: 0 20px;
+    font-weight: 300;
+    margin-bottom: 15px;
+ }
+ #products .products-items span{
+    font-size: 18px;
+    font-weight: 600;
+    margin-left: 5px;
+ }
+ #offers {
+    background: #fff;
+    padding: 5rem 0;
+ }
+ #offers .offers-items{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+ #offers .offers-items .offers-item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px;
+ }
+ #offers .offers-items .offers-item img{
+    width:80px;
+    border-radius:50%;
+    margin-right: 20px;
+ }
+ #offers .offers-items .offers-item h3{
+    color: rgb(21, 77, 92);
+    border-bottom: 1px dashed #0d0d18;
+    margin-bottom: 30px ;
+    padding-bottom: 5px;
+    position: relative;
+ }
+ #offers .offers-items .offers-item span{
+    position:absolute;
+    top:0;
+    right: 20px;
+
+ }
+ #offers .offers-items .offers-item p{
+    margin-top:10px;
+ }
+ #offers.btu{
+    display: block;
+    margin: 10px auto 0;
+    background: darkgrey;
+    color: black;
+    cursor: pointer;
+ }
+ #offers .btn:hover{
+    background: lightpink;
+ }
+ #contact{
+    padding: 5rem 0;
+    background: #fff;
+ }
+ #contact .container{
+    max-width: 900px;
+ }
+#contact .contact-content{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#contact .contact-content .contact-info{
+    width: 50%;
+
+}
+#contact .contact-content .contact-info div{
+    margin: 30px 0;
+    line-height: 1.7;
+}
+#contact .contact-content .contact-info h3{
+    font-size: 28px;
+    color: blueviolet;
+    margin-bottom: 10px;
+}
+#contact .contact-content .contact-info p {
+    color: darkslategrey;
+}
+#contact .contact-content .contact-info i{
+    color:rgb(86, 86, 146);
+    margin-right: 5px;
+}
+#contact .contact-content .contact-info a i{
+    color: #fff;
+    background-color: blueviolet;
+    padding: 15px;
+    border-radius: 50%;
+    font-size:20px;
+}
+#contact .contact-content .contact-info a i:hover{
+    background: cornflowerblue;
+    color: cadetblue;
+
+}
+form{
+    width: 50%;
+}
+form input,
+textarea{
+
+    display: block;
+    width:100%;
+    padding:20px 15px;
+    margin: 20px 0;
+    border: none;
+    background-color: rgb(229, 215, 222);
+
+}
+#contact .btn{
+    margin: right;
+    background: cornflowerblue;
+    color:darkslategray;
+    cursor:pointer;
+}
+#contact .btn:hover{
+    background-color: midnightblue;
+}
+#footer{
+    background: burlywood;
+    text-align:center;
+    color: #0d0d18;
+    padding: 15px 0;
+    font-size: 14px;
+}
+#footer a{
+    color: rgb(104, 52, 94);
+}
+
+
+
+
+
+
+
